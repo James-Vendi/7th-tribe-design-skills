@@ -1,0 +1,15 @@
+{
+  "name": "seventh-tribe-design-marketplace",
+  "description": "Design-quality skills from 7th Tribe Designs",
+  "owner": {
+    "name": "James Vendi Bitrus",
+    "url": "https://www.linkedin.com/in/jamesvendi/"
+  },
+  "plugins": [
+    {
+      "name": "seventh-tribe-design",
+      "source": "./plugins/seventh-tribe-design",
+      "description": "Project-first UI design skill that preserves existing colors and fonts."
+    }
+  ]
+}
