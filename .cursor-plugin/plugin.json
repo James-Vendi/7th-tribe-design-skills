@@ -1,0 +1,11 @@
+{
+  "name": "seventh-tribe-design",
+  "version": "1.1.0",
+  "displayName": "7th Tribe Design Skills",
+  "description": "Project-first design quality skill for AI agents",
+  "author": {
+    "name": "James Vendi Bitrus",
+    "url": "https://www.linkedin.com/in/jamesvendi/"
+  },
+  "license": "MIT"
+}
