@@ -1,0 +1,16 @@
+/* Optional fallback tokens. Never apply globally or import into a pre-branded project automatically.
+   The agent must inspect the host tokens first. Apply this wrapper only when missing roles
+   genuinely require a fallback. Approximate, not measurements from Figma. */
+.st-skill-surface {
+  --st-background: #fafafa;
+  --st-foreground: #171717;
+  --st-surface: #ffffff;
+  --st-muted: #707070;
+  --st-border: #e5e5e5;
+  --st-primary: #171717;
+  --st-primary-foreground: #ffffff;
+  --st-font: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --st-radius: 10px;
+  --st-content-width: 1200px;
+}
+/* No :root, body, html, * global rules; no remapping of --primary or --font-sans. */
